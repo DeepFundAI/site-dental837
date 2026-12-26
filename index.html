@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>Dental837 Local — Offline X12 837D Validator &amp; ADA J430 PDF</title>
+  <meta name="description" content="100% browser-local X12 837D (005010X224A2) dental claim validator, SV3/TOO tooth-surface scrubber, Clean/Rejected splitter &amp; ADA J430-Compatible PDF. Zero PHI.">
+  <link rel="canonical" href="https://dental837.deepfundai.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Dental837 Local — Offline X12 837D Validator &amp; ADA J430 PDF">
+  <meta property="og:description" content="100% browser-local X12 837D (005010X224A2) dental claim validator, SV3/TOO tooth-surface scrubber, Clean/Rejected splitter &amp; ADA J430-Compatible PDF. Zero PHI.">
+  <meta property="og:url" content="https://dental837.deepfundai.com/">
+  <meta property="og:image" content="https://dental837.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dental837 Local — Offline X12 837D Validator &amp; ADA J430 PDF">
+  <meta name="twitter:description" content="100% browser-local X12 837D (005010X224A2) dental claim validator, SV3/TOO tooth-surface scrubber, Clean/Rejected splitter &amp; ADA J430-Compatible PDF. Zero PHI.">
+  <meta name="twitter:image" content="https://dental837.deepfundai.com/og-cover.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Dental837 Local",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web Browser (100% Client-Side)",
+    "url": "https://dental837.deepfundai.com/",
+    "image": "https://dental837.deepfundai.com/og-cover.jpg",
+    "description": "100% browser-local X12 837D (005010X224A2) dental claim validator, SV3/TOO tooth-surface scrubber, Clean/Rejected splitter & ADA J430-Compatible PDF. Zero PHI.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d9488'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='monospace' font-weight='900' font-size='22' fill='%23fff'%3E837D%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles-base.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark">837D</span>
+        <span>Dental837 <span class="brand-sub">Local</span></span>
+      </a>
+      <div class="topbar-actions">
+        <span class="pill pill-ok pill-desktop">Zero Upload · CSP connect-src none</span>
+        <button id="clearRamBtn" type="button" class="btn-danger">Clear RAM</button>
+        <button id="openPricingBtn" type="button">Pricing</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero">
+      <div>
+        <h1>X12 837D (005010X224A2) Dental Claim Scrubber, Splitter &amp; ADA J430-Compatible PDF</h1>
+        <p>Validate Loop 2400 SV3/TOO tooth &amp; surface anatomy, 80840-Luhn NPIs, and exact-cent CLM02 totals strictly inside browser RAM. NOT affiliated with ADA. NOT a HIPAA clearinghouse or Business Associate (zero PHI leaves your browser).</p>
+      </div>
+    </section>
+
+    <nav class="tabs" role="tablist" aria-label="Dental837 Workbench Tabs">
+      <button id="tabBtn-audit" type="button" class="tab-btn active" role="tab" aria-selected="true">1. Validate &amp; Split</button>
+      <button id="tabBtn-builder" type="button" class="tab-btn" role="tab" aria-selected="false">2. 837D Builder</button>
+      <button id="tabBtn-pdf" type="button" class="tab-btn" role="tab" aria-selected="false">3. ADA J430 PDF</button>
+    </nav>
+
+    <!-- TAB 1: VALIDATE & SPLIT -->
+    <section id="panel-audit" role="tabpanel">
+      <div class="card">
+        <div class="card-head">
+          <h2>Load or Paste X12 837D (005010X224A2)</h2>
+          <div class="toolbar">
+            <label class="btn file-label" for="auditFileInput">Open .837 / .edi / .txt</label>
+            <input id="auditFileInput" type="file" accept=".837,.837d,.edi,.x12,.txt" class="sr-only">
+            <button id="sampleCleanBtn" type="button">Sample: Clean</button>
+            <button id="sampleMixedBtn" type="button">Sample: Mixed Defects</button>
+            <button id="sampleStressBtn" type="button">Sample: 15-Line / $99M</button>
+            <button id="validateBtn" type="button" class="btn-primary">Validate 837D</button>
+          </div>
+        </div>
+        <textarea id="auditRawInput" class="code-box" spellcheck="false" aria-label="Raw X12 837D EDI Input" placeholder="Paste raw X12 837D (005010X224A2) segments starting with ISA..."></textarea>
+        <div id="auditStatusBanner" class="notice mt-12" hidden></div>
+        <div id="cleanBlockNote" class="notice notice-err" hidden></div>
+        <div class="toolbar mt-12">
+          <button id="exportCleanBtn" type="button" class="btn-primary" disabled>Export Clean .837D</button>
+          <button id="exportRejectedBtn" type="button" disabled>Export Rejected .837D</button>
+          <button id="exportAuditCsvBtn" type="button" disabled>Export Audit CSV (BOM)</button>
+        </div>
+      </div>
+
+      <div id="auditKpis" class="kpi-grid"></div>
+
+      <div class="card">
+        <div class="card-head"><h3>Claims Summary (CLM Level)</h3></div>
+        <div class="table-wrap">
+          <table class="stack-mobile">
+            <thead>
+              <tr><th>Claim ID</th><th>Status</th><th>Patient</th><th>Billing NPI</th><th class="num">Lines / Pages</th><th class="num">CLM02 Total</th><th>J430 PDF</th></tr>
+            </thead>
+            <tbody id="auditClaimsBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h3>Envelope, NPI, SV3 &amp; TOO Tooth/Surface Audit Findings (Click row to inspect segment)</h3></div>
+        <div id="rawSegmentStrip" class="raw-strip" hidden></div>
+        <div class="table-wrap">
+          <table class="stack-mobile">
+            <thead>
+              <tr><th>Severity</th><th>Claim</th><th>Code</th><th>Field / Segment</th><th>Message</th></tr>
+            </thead>
+            <tbody id="auditIssuesBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- TAB 2: 837D BUILDER -->
+    <section id="panel-builder" role="tabpanel" hidden>
+      <div class="card">
+        <div class="card-head">
+          <h2>Build Compliant X12 837D (005010X224A2)</h2>
+          <div class="toolbar">
+            <button id="loadBuilderPresetBtn" type="button">Load Synthetic Preset</button>
+            <label class="btn file-label" for="builderCsvInput">Import CDT Lines CSV</label>
+            <input id="builderCsvInput" type="file" accept=".csv,.txt" class="sr-only">
+            <button id="addServiceLineBtn" type="button">+ Add CDT Line</button>
+          </div>
+        </div>
+        <div class="form-grid">
+          <div class="field"><label for="bBillingName">Billing Practice / Dentist *</label><input id="bBillingName" type="text"></div>
+          <div class="field"><label for="bBillingNpi">Billing 10-Digit NPI *</label><input id="bBillingNpi" type="text" maxlength="10"></div>
+          <div class="field"><label for="bBillingTin">Billing 9-Digit TIN (EIN) *</label><input id="bBillingTin" type="text" maxlength="9"></div>
+          <div class="field"><label for="bBillingAddr">Billing Street Address</label><input id="bBillingAddr" type="text"></div>
+          <div class="field"><label for="bBillingCity">Billing City</label><input id="bBillingCity" type="text"></div>
+          <div class="field"><label for="bBillingState">Billing State</label><input id="bBillingState" type="text" maxlength="2"></div>
+          <div class="field"><label for="bBillingZip">Billing ZIP</label><input id="bBillingZip" type="text" maxlength="10"></div>
+          <div class="field"><label for="bRenderLast">Treating Dentist Last</label><input id="bRenderLast" type="text"></div>
+          <div class="field"><label for="bRenderFirst">Treating Dentist First</label><input id="bRenderFirst" type="text"></div>
+          <div class="field"><label for="bRenderNpi">Treating Dentist NPI</label><input id="bRenderNpi" type="text" maxlength="10"></div>
+          <div class="field"><label for="bPayerName">Dental Payer Name *</label><input id="bPayerName" type="text"></div>
+          <div class="field"><label for="bPayerId">Payer ID *</label><input id="bPayerId" type="text"></div>
+          <div class="field"><label for="bSubLast">Subscriber Last Name *</label><input id="bSubLast" type="text"></div>
+          <div class="field"><label for="bSubFirst">Subscriber First Name *</label><input id="bSubFirst" type="text"></div>
+          <div class="field"><label for="bSubId">Subscriber Member ID *</label><input id="bSubId" type="text"></div>
+          <div class="field"><label for="bSubDob">Subscriber DOB (YYYY-MM-DD)</label><input id="bSubDob" type="text" placeholder="1988-04-15"></div>
+          <div class="field"><label for="bGroupNum">Group Number</label><input id="bGroupNum" type="text"></div>
+          <div class="field"><label for="bClaimControl">Claim Control ID *</label><input id="bClaimControl" type="text"></div>
+          <div class="field"><label for="bMissingTeeth">Missing Teeth (DN2, comma)</label><input id="bMissingTeeth" type="text" placeholder="1,16,17,32"></div>
+          <div class="field"><label for="bRemarks">Claim Remarks (NTE)</label><input id="bRemarks" type="text"></div>
+        </div>
+
+        <h3 class="mt-12">CDT Service Lines (SV3 + TOO)</h3>
+        <div class="table-wrap mt-12">
+          <table class="stack-mobile">
+            <thead>
+              <tr><th>Service Date</th><th>Area</th><th>Tooth</th><th>Surfaces</th><th>CDT *</th><th>Qty</th><th>Fee (USD) *</th><th>Action</th></tr>
+            </thead>
+            <tbody id="builderLinesBody"></tbody>
+          </table>
+        </div>
+
+        <div id="builderErrors" class="notice notice-err mt-12" hidden></div>
+        <div id="builderDirtyBanner" class="notice notice-warn mt-12" hidden></div>
+
+        <div class="toolbar mt-12">
+          <button id="generate837Btn" type="button" class="btn-primary">Generate 837D</button>
+          <button id="builderDownloadBtn" type="button" disabled>Download .837D</button>
+          <button id="builderSendToAuditBtn" type="button" disabled>Send to Tab 1 Validator</button>
+        </div>
+        <textarea id="builderOutputPreview" class="code-box mt-12" readonly aria-label="Generated X12 837D Output" placeholder="Click Generate 837D to preview validated 005010X224A2 output..."></textarea>
+      </div>
+    </section>
+
+    <!-- TAB 3: ADA J430-COMPATIBLE VECTOR PDF -->
+    <section id="panel-pdf" role="tabpanel" hidden>
+      <div class="card">
+        <div class="card-head">
+          <h2>ADA J430-Compatible Vector PDF (Pre-Flight Review Copy)</h2>
+          <div class="toolbar">
+            <select id="pdfClaimSelect" aria-label="Select Dental Claim for J430 PDF"></select>
+            <label class="check-inline"><input id="pdfMaskIdsCheck" type="checkbox" checked><span>Mask Member ID</span></label>
+            <button id="downloadSinglePdfBtn" type="button" class="btn-primary" disabled>Download Selected PDF</button>
+            <button id="downloadAllPdfBtn" type="button" disabled>Download Batch PDF</button>
+            <button id="pdfClearRamBtn" type="button" class="btn-danger">Clear RAM</button>
+          </div>
+        </div>
+        <div class="notice">100% pure-code vector US Letter PDF (10 service lines per page, automatic continuation Page X of N, zero scanned form images). NOT an Official ADA Form — NOT affiliated with or endorsed by the American Dental Association (ADA).</div>
+        <div id="j430PreviewStage"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="/">837D Workbench</a>
+        <a href="/edi-837d-dental-claim-validator/">837D Dental Claim Validator</a>
+        <a href="/edi-837d-to-ada-j430-pdf/">837D to ADA J430 PDF</a>
+        <a href="/dental-tooth-surface-code-checker/">Tooth &amp; Surface Checker</a>
+        <a href="/hipaa-offline-837d-viewer/">HIPAA Offline 837D Viewer</a>
+        <a href="https://clear835.deepfundai.com/" rel="noopener">Clear835 (835 ERA)</a>
+        <a href="https://claim1500.deepfundai.com/" rel="noopener">Claim1500 (837P CMS-1500)</a>
+        <a href="https://ub04.deepfundai.com/" rel="noopener">UB04Sheet (837I UB-04)</a>
+      </div>
+      <p><strong>Compliance Notice:</strong> Dental837 Local is 100% browser-local (enforced via HTTP <code>CSP connect-src 'none'</code>). NOT affiliated with or endorsed by the American Dental Association (ADA). NOT a HIPAA clearinghouse, covered entity, or Business Associate (no BAA required because zero PHI leaves your browser RAM). Support: <a href="mailto:support@deepfundai.com">support@deepfundai.com</a></p>
+    </div>
+  </footer>
+
+  <div id="pricingModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="pricingModalTitle" hidden>
+    <div class="modal-card">
+      <div class="card-head">
+        <h2 id="pricingModalTitle">Dental837 Local — Free Preview &amp; Planned Lifetime Pricing</h2>
+        <button id="closePricingBtn" type="button">Close (Esc)</button>
+      </div>
+      <div id="pricingModalBody"></div>
+    </div>
+  </div>
+
+  <script src="/checkout-config.js"></script>
+  <script type="module" src="/src/app.mjs"></script>
+</body>
+</html>

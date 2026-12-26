@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>X12 837D Tooth &amp; Surface Code Checker (TOO) | Dental837</title>
+  <meta name="description" content="Check Universal JP tooth numbers (1-32, A-T, 51-82, AS-TS), oral cavity codes (SV304), and anterior vs posterior tooth surface rules (M/O/D/B/L/I/F) locally.">
+  <link rel="canonical" href="https://dental837.deepfundai.com/dental-tooth-surface-code-checker/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="X12 837D Tooth &amp; Surface Code Checker (TOO) | Dental837">
+  <meta property="og:description" content="Check Universal JP tooth numbers (1-32, A-T, 51-82, AS-TS), oral cavity codes (SV304), and anterior vs posterior tooth surface rules (M/O/D/B/L/I/F) locally.">
+  <meta property="og:url" content="https://dental837.deepfundai.com/dental-tooth-surface-code-checker/">
+  <meta property="og:image" content="https://dental837.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="X12 837D Tooth &amp; Surface Code Checker (TOO) | Dental837">
+  <meta name="twitter:description" content="Check Universal JP tooth numbers (1-32, A-T, 51-82, AS-TS), oral cavity codes (SV304), and anterior vs posterior tooth surface rules (M/O/D/B/L/I/F) locally.">
+  <meta name="twitter:image" content="https://dental837.deepfundai.com/og-cover.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Dental837 Local — Tooth & Surface Code Checker",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web Browser (100% Client-Side)",
+    "url": "https://dental837.deepfundai.com/dental-tooth-surface-code-checker/",
+    "image": "https://dental837.deepfundai.com/og-cover.jpg",
+    "description": "Check Universal JP tooth numbers (1-32, A-T, 51-82, AS-TS), oral cavity codes (SV304), and anterior vs posterior tooth surface rules (M/O/D/B/L/I/F) locally.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d9488'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='monospace' font-weight='900' font-size='22' fill='%23fff'%3E837D%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles-base.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/"><span class="brand-mark">837D</span><span>Dental837 <span class="brand-sub">Local</span></span></a>
+      <div class="topbar-actions">
+        <span class="pill pill-ok pill-desktop">Universal JP · SV3 + TOO</span>
+        <a class="btn btn-primary" href="/">Run Checker</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <article class="seo-article card">
+      <h1>Dental 837D Tooth Number &amp; Surface Anatomy Checker (Loop 2400 SV3 + TOO)</h1>
+      <p>Tooth and surface coding mistakes are the #1 cause of front-end 277CA dental rejections. Dental837 Local validates every Loop 2400 <code>SV3</code> and <code>TOO</code> segment against Universal/National Tooth System (<code>JP</code>) anatomical rules locally in your browser.</p>
+      <div class="seo-cta">
+        <a class="btn btn-primary" href="/?sample=mixed">Inspect Tooth/Surface Errors</a>
+        <a class="btn" href="/?tab=builder">Build Valid TOO Segments</a>
+      </div>
+      <h2>Anatomy &amp; Coding Rules Enforced</h2>
+      <ul>
+        <li><strong>Valid Tooth Ranges (<code>TOO02</code>):</strong> Permanent teeth <code>1–32</code> (<code>01–32</code>), primary teeth <code>A–T</code>, and supernumerary teeth <code>51–82</code> / <code>AS–TS</code>. Out-of-range values like <code>00</code>, <code>33</code>, <code>U</code>, or <code>Z</code> are rejected immediately.</li>
+        <li><strong>Anterior vs. Posterior Surface Conflicts (<code>TOO03</code>):</strong> Maximum 5 unique surfaces from <code>M, O, D, B, L, I, F</code>. Anterior teeth (<code>6–11, 22–27, C–H, M–R</code>) cannot carry <code>O</code> (occlusal) or <code>B</code> (buccal) — use <code>I</code>/<code>F</code>. Posterior teeth cannot carry <code>I</code> (incisal) — use <code>O</code>.</li>
+        <li><strong>Oral Cavity Area Codes (<code>SV304</code>):</strong> Strictly enforces ANSI/ADA codes <code>00, 01, 02, 10, 20, 30, 40</code>.</li>
+        <li><strong>CDT Tooth Requirements:</strong> Flags missing <code>TOO</code> tooth/surface data on restorative fillings (<code>D2140–D2394</code>), crowns (<code>D2710–D2794</code>), and extractions (<code>D7140</code>, <code>D7210</code>).</li>
+      </ul>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="/">837D Workbench</a>
+        <a href="/edi-837d-dental-claim-validator/">837D Dental Claim Validator</a>
+        <a href="/edi-837d-to-ada-j430-pdf/">837D to ADA J430 PDF</a>
+        <a href="/hipaa-offline-837d-viewer/">HIPAA Offline 837D Viewer</a>
+      </div>
+      <p>NOT affiliated with or endorsed by the American Dental Association (ADA). NOT a HIPAA clearinghouse, covered entity, or Business Associate (zero PHI leaves your browser RAM). Support: <a href="mailto:support@deepfundai.com">support@deepfundai.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>

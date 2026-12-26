@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="no-referrer">
+  <title>X12 837D Dental Claim Validator &amp; Splitter | Dental837 Local</title>
+  <meta name="description" content="Validate X12 837D (005010X224A2) dental EDI files offline in browser RAM. Catch bad NPIs, SV3/CLM02 cent mismatches, invalid TOO teeth &amp; split Clean claims.">
+  <link rel="canonical" href="https://dental837.deepfundai.com/edi-837d-dental-claim-validator/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="X12 837D Dental Claim Validator &amp; Splitter | Dental837 Local">
+  <meta property="og:description" content="Validate X12 837D (005010X224A2) dental EDI files offline in browser RAM. Catch bad NPIs, SV3/CLM02 cent mismatches, invalid TOO teeth &amp; split Clean claims.">
+  <meta property="og:url" content="https://dental837.deepfundai.com/edi-837d-dental-claim-validator/">
+  <meta property="og:image" content="https://dental837.deepfundai.com/og-cover.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="X12 837D Dental Claim Validator &amp; Splitter | Dental837 Local">
+  <meta name="twitter:description" content="Validate X12 837D (005010X224A2) dental EDI files offline in browser RAM. Catch bad NPIs, SV3/CLM02 cent mismatches, invalid TOO teeth &amp; split Clean claims.">
+  <meta name="twitter:image" content="https://dental837.deepfundai.com/og-cover.jpg">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Dental837 Local — X12 837D Validator & Splitter",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web Browser (100% Client-Side)",
+    "url": "https://dental837.deepfundai.com/edi-837d-dental-claim-validator/",
+    "image": "https://dental837.deepfundai.com/og-cover.jpg",
+    "description": "Validate X12 837D (005010X224A2) dental EDI files offline in browser RAM. Catch bad NPIs, SV3/CLM02 cent mismatches, invalid TOO teeth & split Clean claims.",
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230d9488'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='monospace' font-weight='900' font-size='22' fill='%23fff'%3E837D%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles-base.css">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="wrap topbar-inner">
+      <a class="brand" href="/"><span class="brand-mark">837D</span><span>Dental837 <span class="brand-sub">Local</span></span></a>
+      <div class="topbar-actions">
+        <span class="pill pill-ok pill-desktop">Zero Upload · CSP connect-src none</span>
+        <a class="btn btn-primary" href="/">Open Workbench</a>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <article class="seo-article card">
+      <h1>Browser-Local X12 837D (005010X224A2) Dental Claim Validator &amp; Splitter</h1>
+      <p>Clearinghouses reject entire dental batches when a single <code>CLM</code> has an unbalanced <code>SV302</code> fee, a bad Billing or Treating Dentist NPI check digit, or a broken <code>TOO</code> tooth surface. Dental837 Local scrubs your 837D file directly inside browser RAM and separates Clean vs. Rejected claims before upload.</p>
+      <div class="seo-cta">
+        <a class="btn btn-primary" href="/?sample=mixed">Try Mixed Defects Sample</a>
+        <a class="btn" href="/?tab=builder">Open 837D Builder</a>
+      </div>
+      <h2>What Dental837 Local Checks Before Clearinghouse Upload</h2>
+      <ul>
+        <li><strong>Strict 005010X224A2 Envelope Verification:</strong> Blocks accidental 837P (<code>005010X222A1</code>), 837I (<code>005010X223A2</code>), or 835 ERA files and verifies <code>SE01</code>, <code>GE01</code>, <code>IEA01</code> counts and control numbers.</li>
+        <li><strong>Exact-Cent BigInt Balancing:</strong> Confirms <code>CLM02 === Sum(SV302)</code> to the exact penny (supports up to <code>$99,999,999.99</code> without floating-point drift).</li>
+        <li><strong>CMS 80840-Luhn NPI &amp; 9-Digit TIN Checks:</strong> Validates Loop 2010AA Billing Provider NPI/Tax ID and Loop 2310B Treating Dentist NPI.</li>
+        <li><strong>Clean / Rejected Batch Splitting:</strong> Exports a valid Clean <code>.837D</code> with recalculated <code>SE01/GE01/IEA01</code> (hard-blocked when 0 clean claims exist) alongside a formula-safe UTF-8 BOM Audit CSV.</li>
+      </ul>
+      <h2>Part of the Zero-Upload US Healthcare X12 Suite</h2>
+      <p>Pair Dental837 Local with <a href="https://clear835.deepfundai.com/" rel="noopener">Clear835</a> for 835 ERA payment reconciliation and <a href="https://claim1500.deepfundai.com/" rel="noopener">Claim1500</a> for 837P medical claims to CMS-1500 PDF.</p>
+    </article>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-links">
+        <a href="/">837D Workbench</a>
+        <a href="/edi-837d-to-ada-j430-pdf/">837D to ADA J430 PDF</a>
+        <a href="/dental-tooth-surface-code-checker/">Tooth &amp; Surface Checker</a>
+        <a href="/hipaa-offline-837d-viewer/">HIPAA Offline 837D Viewer</a>
+      </div>
+      <p>NOT affiliated with or endorsed by the American Dental Association (ADA). NOT a HIPAA clearinghouse, covered entity, or Business Associate (zero PHI leaves your browser RAM). Support: <a href="mailto:support@deepfundai.com">support@deepfundai.com</a></p>
+    </div>
+  </footer>
+</body>
+</html>
